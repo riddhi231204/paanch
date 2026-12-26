@@ -47,6 +47,10 @@
         </li>
         <li>Comments, with the author's public name, and the owner's replies.</li>
         <li>The same kinds of data for the owner's Instagram accounts, from Meta.</li>
+        <li>
+          Google Drive: only the backup files that Paanch's own backup tool creates. It
+          cannot see any other file in the Drive.
+        </li>
       </ul>
 
       <h2>How it is used</h2>
@@ -57,13 +61,15 @@
 
       <h2>Where it is stored</h2>
       <p>
-        In a database on the owner's Mac. Sign-in tokens are kept in the macOS Keychain.
+        In a database on the owner's Mac. Sign-in tokens are kept in the macOS Keychain;
+        those for Google Drive are in a file encrypted with a key from the Keychain.
         Paanch has no server of its own, and the developer collects nothing from it.
       </p>
 
       <h2>Who receives data</h2>
       <ul>
         <li>Google (YouTube): approved videos, their details and comment replies.</li>
+        <li>Google (Drive): backup copies of the owner's videos and project files.</li>
         <li>Meta (Instagram): approved reels, captions and replies.</li>
         <li>
           AI services, only when the owner uses the chat inside the app. The message
